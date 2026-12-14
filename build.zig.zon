@@ -1,19 +1,22 @@
 .{
     .name = .wing,
-    .version = "0.2.0",
+    .version = "0.3.0",
     .fingerprint = 0xb8020544bd47cbc5, // Changing this has security and trust implications.
-    .minimum_zig_version = "0.16.0",
+    .minimum_zig_version = "0.17.0",
     .dependencies = .{
-        // Pinned to the talon repository commit used by this project.
-        .talon = .{
-            .url = "https://codeload.github.com/dacheng-zig/talon/tar.gz/231648fa3971d81476fa0eacdb5bed8b0a9bbf2a",
-            .hash = "talon-0.1.0-2ZGSTbN3CQA57gCqKt0-KqVtlM1mUwQ05PIR8x0gON7o",
+        .zio = .{
+            .url = "https://github.com/lalinsky/zio/archive/refs/tags/v0.20.1.tar.gz",
+            .hash = "zio-0.20.1-xHbVVI0wLwDgE2dXWDCWH0UfCQYEhnBYHs1Td12oAGeR",
+        },
+        .falcon = .{
+            .url = "git+https://github.com/dacheng-zig/falcon?ref=0.7.0#d6961c3852410999a24434f049931351519bbb66",
+            .hash = "falcon-0.7.0-8mCMbBPVBgA2wWOdOe0G94-Tn80TV8Lw0dELpnxN_aHg",
         },
     },
     .paths = .{
         "build.zig",
         "build.zig.zon",
+        "LICENSE",
         "src",
-        "docs",
     },
 }
